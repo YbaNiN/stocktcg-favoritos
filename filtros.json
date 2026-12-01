@@ -33,12 +33,16 @@
       "nombre": "30 Aniversario",
       "formatos": [
         "etb",
-        "booster-bundle"
+        "booster-bundle",
+        "ultra-premium-collection"
       ],
       "palabras": [
         "celebracion 30 aniversario"
       ],
-      "activa": true
+      "activa": true,
+      "precio_min_tipo": {
+        "ultra-premium-collection": 150
+      }
     },
     {
       "nombre": "Caos Creciente",
