@@ -229,6 +229,34 @@
       ]
     },
     {
+      "nombre": "Fulgor Negro",
+      "palabras": [
+        "fulgor negro",
+        "black bolt"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb"
+      ],
+      "excluir": [
+        "case"
+      ]
+    },
+    {
+      "nombre": "Llama Blanca",
+      "palabras": [
+        "llama blanca",
+        "white flare"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb"
+      ],
+      "excluir": [
+        "case"
+      ]
+    },
+    {
       "nombre": "ETB baratas de cualquier colección",
       "activa": false,
       "formatos": [
