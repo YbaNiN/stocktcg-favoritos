@@ -10,7 +10,20 @@
         "megacharizard x ultra premium",
         "dracaufeu x ultra premium"
       ],
-      "activa": true
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "Evoluciones Prismáticas",
@@ -18,7 +31,20 @@
         "evoluciones prismaticas",
         "prismatic evolutions"
       ],
-      "activa": true
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "Héroes Ascendentes",
@@ -27,13 +53,26 @@
         "ascenso heroico",
         "ascended heroes"
       ],
-      "activa": true
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "30 Aniversario",
       "formatos": [
         "etb",
-        "booster-bundle",
+        "booster-box",
         "ultra-premium-collection"
       ],
       "palabras": [
@@ -41,8 +80,13 @@
       ],
       "activa": true,
       "precio_min_tipo": {
+        "booster-box": 115,
         "ultra-premium-collection": 150
-      }
+      },
+      "excluir": [
+        "18",
+        "case"
+      ]
     },
     {
       "nombre": "Caos Creciente",
@@ -53,14 +97,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -72,14 +118,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -91,14 +139,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -111,14 +161,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -130,14 +182,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -149,7 +203,8 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
@@ -157,7 +212,8 @@
         "flammes"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -169,14 +225,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
@@ -189,7 +247,8 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
@@ -197,6 +256,7 @@
       ],
       "precio_min_tipo": {
         "booster-box": 115,
+        "ultra-premium-collection": 60,
         "etb": 20
       }
     },
@@ -208,11 +268,18 @@
       ],
       "activa": true,
       "formatos": [
-        "etb"
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
+        "18",
         "case"
-      ]
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "Corona Astral",
@@ -222,11 +289,18 @@
       ],
       "activa": true,
       "formatos": [
-        "etb"
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
+        "18",
         "case"
-      ]
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "Fulgor Negro",
@@ -236,11 +310,18 @@
       ],
       "activa": true,
       "formatos": [
-        "etb"
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
+        "18",
         "case"
-      ]
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "Llama Blanca",
@@ -250,11 +331,18 @@
       ],
       "activa": true,
       "formatos": [
-        "etb"
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
+        "18",
         "case"
-      ]
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "ultra-premium-collection": 60
+      }
     },
     {
       "nombre": "Tempestad Plateada",
@@ -265,14 +353,16 @@
       "activa": true,
       "formatos": [
         "etb",
-        "booster-box"
+        "booster-box",
+        "ultra-premium-collection"
       ],
       "excluir": [
         "18",
         "case"
       ],
       "precio_min_tipo": {
-        "booster-box": 115
+        "booster-box": 115,
+        "ultra-premium-collection": 60
       }
     },
     {
