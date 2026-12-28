@@ -276,6 +276,1065 @@
       }
     },
     {
+      "nombre": "Puños Fluidos",
+      "palabras": [
+        "punos fluidos",
+        "flowing fists"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115,
+        "etb": 20
+      }
+    },
+    {
+      "nombre": "Fábula Sombría",
+      "palabras": [
+        "fabula sombria",
+        "shrouded fable"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Fuerzas Temporales",
+      "palabras": [
+        "fuerzas temporales",
+        "temporal forces"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Destinos de Paldea",
+      "palabras": [
+        "destinos paldea",
+        "paldean fates"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Brecha Paradójica",
+      "palabras": [
+        "brecha paradojica",
+        "paradox rift"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "151",
+      "palabras": [
+        "151"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Evoluciones en Paldea",
+      "palabras": [
+        "evoluciones paldea",
+        "paldea evolved"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Escarlata y Púrpura",
+      "palabras": [
+        "scarlet violet base"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Cenit Supremo",
+      "palabras": [
+        "cenit supremo",
+        "crown zenith"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Origen Perdido",
+      "palabras": [
+        "origen perdido",
+        "lost origin"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Pokémon GO",
+      "palabras": [
+        "\"pokemon go\""
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Resplandor Astral",
+      "palabras": [
+        "resplandor astral",
+        "astral radiance"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Astros Brillantes",
+      "palabras": [
+        "astros brillantes",
+        "brilliant stars"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Golpe Fusión",
+      "palabras": [
+        "golpe fusion",
+        "fusion strike"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Celebraciones",
+      "palabras": [
+        "celebraciones",
+        "celebrations"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case",
+        "30"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Cielos Evolutivos",
+      "palabras": [
+        "cielos evolutivos",
+        "evolving skies"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Reinado Escalofriante",
+      "palabras": [
+        "reinado escalofriante",
+        "chilling reign"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Estilos de Combate",
+      "palabras": [
+        "estilos combate",
+        "battle styles"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Destinos Brillantes",
+      "palabras": [
+        "destinos brillantes",
+        "shining fates"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Voltaje Vívido",
+      "palabras": [
+        "voltaje vivido",
+        "vivid voltage"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Camino de Campeones",
+      "palabras": [
+        "camino campeones",
+        "champion s path"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Oscuridad Incandescente",
+      "palabras": [
+        "oscuridad incandescente",
+        "darkness ablaze"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Choque Rebelde",
+      "palabras": [
+        "choque rebelde",
+        "rebel clash"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Espada y Escudo",
+      "palabras": [
+        "sword shield base"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Eclipse Cósmico",
+      "palabras": [
+        "eclipse cosmico",
+        "cosmic eclipse"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Destinos Ocultos",
+      "palabras": [
+        "destinos ocultos",
+        "hidden fates"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Mentes Unidas",
+      "palabras": [
+        "mentes unidas",
+        "unified minds"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Vínculos Indestructibles",
+      "palabras": [
+        "vinculos indestructibles",
+        "unbroken bonds"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Unión de Aliados",
+      "palabras": [
+        "union aliados"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Truenos Perdidos",
+      "palabras": [
+        "truenos perdidos",
+        "lost thunder"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Majestad de Dragones",
+      "palabras": [
+        "majestad dragones",
+        "dragon majesty"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Tormenta Celestial",
+      "palabras": [
+        "tormenta celestial",
+        "celestial storm"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Luz Prohibida",
+      "palabras": [
+        "luz prohibida",
+        "forbidden light"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Ultraprisma",
+      "palabras": [
+        "ultraprisma",
+        "ultra prisma",
+        "ultra prism"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Invasión Carmesí",
+      "palabras": [
+        "invasion carmesi",
+        "crimson invasion"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Leyendas Luminosas",
+      "palabras": [
+        "leyendas luminosas",
+        "shining legends"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Sombras Ardientes",
+      "palabras": [
+        "sombras ardientes",
+        "burning shadows"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Albor de Guardianes",
+      "palabras": [
+        "albor guardianes",
+        "guardians rising"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Sol y Luna",
+      "palabras": [
+        "sun moon base"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Evoluciones XY",
+      "palabras": [
+        "xy evolutions",
+        "xy evoluciones"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Asedio de Vapor",
+      "palabras": [
+        "asedio vapor",
+        "steam siege"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Destinos Enfrentados",
+      "palabras": [
+        "destinos enfrentados",
+        "fates collide"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Generaciones",
+      "palabras": [
+        "generations generaciones"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "TurboCrisis",
+      "palabras": [
+        "turbocrisis",
+        "breakpoint"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "TurboImpulso",
+      "palabras": [
+        "turboimpulso",
+        "breakthrough"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Orígenes Antiguos",
+      "palabras": [
+        "origenes antiguos",
+        "ancient origins"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Cielos Rugientes",
+      "palabras": [
+        "cielos rugientes",
+        "roaring skies"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Choque Primigenio",
+      "palabras": [
+        "choque primigenio",
+        "primal clash"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Fuerzas Fantasmales",
+      "palabras": [
+        "fuerzas fantasmales",
+        "phantom forces"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Destellos de Fuego",
+      "palabras": [
+        "destellos fuego",
+        "flashfire"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Negro y Blanco",
+      "palabras": [
+        "black white base"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "HeartGold y SoulSilver",
+      "palabras": [
+        "heartgold soulsilver"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "case"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Megaevolución",
+      "palabras": [
+        "mega evolution",
+        "megaevolucion",
+        "mega evolucion"
+      ],
+      "activa": true,
+      "formatos": [
+        "etb",
+        "booster-box",
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "18",
+        "case",
+        "fantasmales",
+        "phantasmal",
+        "delta",
+        "caos",
+        "chaos",
+        "oscuridad",
+        "pitch",
+        "equilibrio",
+        "perfect",
+        "ascendentes",
+        "ascended",
+        "aniversario",
+        "30th",
+        "fluidos",
+        "flowing",
+        "astral",
+        "charizard"
+      ],
+      "precio_min_tipo": {
+        "booster-box": 115
+      }
+    },
+    {
+      "nombre": "Otras Ultra Premium",
+      "palabras": [],
+      "activa": true,
+      "formatos": [
+        "ultra-premium-collection"
+      ],
+      "excluir": [
+        "accesorios",
+        "case"
+      ],
+      "precio_min_tipo": {
+        "ultra-premium-collection": 60
+      }
+    },
+    {
       "nombre": "ETB baratas de cualquier colección",
       "activa": false,
       "formatos": [
