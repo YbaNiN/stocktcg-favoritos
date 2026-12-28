@@ -1203,8 +1203,10 @@
       }
     },
     {
-      "nombre": "TurboCrisis",
+      "nombre": "TurboLímite",
       "palabras": [
+        "turbolimite",
+        "turbo limite",
         "turbocrisis",
         "breakpoint"
       ],
@@ -1225,6 +1227,7 @@
       "nombre": "TurboImpulso",
       "palabras": [
         "turboimpulso",
+        "turbo impulso",
         "breakthrough"
       ],
       "activa": true,
@@ -1241,7 +1244,7 @@
       }
     },
     {
-      "nombre": "Orígenes Antiguos",
+      "nombre": "Antiguos Orígenes",
       "palabras": [
         "origenes antiguos",
         "ancient origins"
@@ -1279,8 +1282,9 @@
       }
     },
     {
-      "nombre": "Choque Primigenio",
+      "nombre": "Duelos Primigenios",
       "palabras": [
+        "duelos primigenios",
         "choque primigenio",
         "primal clash"
       ],
